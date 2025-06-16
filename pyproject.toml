@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "swedish-personnummer-validator"
+version = "0.1.0"
+description = "Validate a Swedish personnummer with the Luhn check, read the date of birth and sex, and spot samordningsnummer."
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+keywords = ["personnummer", "sweden", "id-verification", "kyc", "luhn", "validation", "checksum"]
+
+[project.scripts]
+personnummer = "personnummer.__main__:main"
+
+[tool.setuptools]
+packages = ["personnummer"]
